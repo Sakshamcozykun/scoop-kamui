@@ -1,0 +1,13 @@
+{
+    "version": "0.4.0",
+    "description": "Movies, anime, manga, music and books from your terminal.",
+    "homepage": "https://github.com/Sakshamcozykun/Kamui",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/Sakshamcozykun/Kamui/releases/download/v0.4.0/kamui-windows-amd64.zip",
+            "hash": "d9f9b659e6118cf65edbb91163dba51577efdb7d7524949834fcce98af07af7e"
+        }
+    },
+    "bin": "kamui.exe"
+}
